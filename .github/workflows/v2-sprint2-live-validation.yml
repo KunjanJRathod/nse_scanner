@@ -28,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: python -m pip install --upgrade pip pandas numpy pytest
       - name: Run all V2 tests
-        run: pytest -q tests/test_v2_data_foundation.py tests/test_v2_indicators_regime.py tests/test_v2_database_snapshots.py
+        run: python -m pytest -q tests/test_v2_data_foundation.py tests/test_v2_indicators_regime.py tests/test_v2_database_snapshots.py
       - name: Restore repository market history and validate Sprint 2
         run: python scripts/complete_sprint2_validation.py
       - name: Upload validation evidence
