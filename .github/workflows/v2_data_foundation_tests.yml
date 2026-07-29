@@ -51,4 +51,4 @@ jobs:
           python -m py_compile scripts/migrate_v1_prices_to_v2.py
 
       - name: Run data-foundation tests
-        run: pytest -q tests/test_v2_data_foundation.py
+        run: python -m pytest -q tests/test_v2_data_foundation.py
