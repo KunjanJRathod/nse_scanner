@@ -25,6 +25,11 @@ def _current_r(position: Position) -> str:
     return f"{(position.last_price - position.entry) / (position.entry - position.initial_stop):+.2f}R"
 
 
+def _pnl(position: Position) -> tuple[float, float]:
+    unrealised = position.remaining_quantity * ((position.last_price or position.entry) - position.entry)
+    return position.realised_pnl, unrealised
+
+
 def _action(position: Position) -> str:
     actions = {
         TradeState.WATCH: "Wait. The setup is being monitored; do not enter yet.",
@@ -53,6 +58,7 @@ def render_portfolio_message(positions: Iterable[Position], trade_date: str) -> 
 
     for position in rows:
         quantity = f"{position.remaining_quantity:g}/{position.quantity:g} open"
+        realised, unrealised = _pnl(position)
         lines.extend([
             f"Trade ID: {position.trade_id}",
             f"Symbol: {position.symbol}",
@@ -64,6 +70,7 @@ def render_portfolio_message(positions: Iterable[Position], trade_date: str) -> 
             f"Target 1: {_price(position.target1)} | Target 2: {_price(position.target2)}",
             f"Current R: {_current_r(position)} | Holding Period: {_sessions_held(position, trade_date)} sessions",
             f"Quantity: {quantity}",
+            f"Realised P&L: {_price(realised)} | Unrealised P&L: {_price(unrealised)}",
             "", f"Action: {_action(position)}", "━━━━━━━━━━━━━━━━━━",
         ])
     return "\n".join(lines)

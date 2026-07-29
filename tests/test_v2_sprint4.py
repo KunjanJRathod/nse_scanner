@@ -16,6 +16,7 @@ def test_position_lifecycle_and_partial_exit():
     assert p.state == TradeState.PARTIAL
     assert p.remaining_quantity == 5
     assert p.realised_quantity == 5
+    assert p.realised_pnl == 50
     assert p.stop == 100
     p = transition(p, "TRAIL", "2026-01-15", trailing_stop=106)
     assert p.state == TradeState.TRAILING
@@ -23,6 +24,7 @@ def test_position_lifecycle_and_partial_exit():
     p = transition(p, "STOP_HIT", "2026-01-20", price=106)
     assert p.state == TradeState.CLOSED
     assert p.remaining_quantity == 0
+    assert p.realised_pnl == 80
 
 
 def test_invalid_transition_rejected():

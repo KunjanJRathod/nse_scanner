@@ -32,6 +32,7 @@ class Position:
     quantity: float
     remaining_quantity: float
     realised_quantity: float = 0.0
+    realised_pnl: float = 0.0
     last_price: float | None = None
     exit_price: float | None = None
     reason: str = "created"
@@ -70,6 +71,7 @@ def transition(position: Position, event: str, trade_date: str, price: float | N
         return replace(position, state=TradeState.PARTIAL, updated_date=trade_date,
                        remaining_quantity=position.remaining_quantity - sold,
                        realised_quantity=position.realised_quantity + sold,
+                       realised_pnl=position.realised_pnl + sold * ((price or position.target1) - position.entry),
                        last_price=price or position.target1,
                        stop=max(position.stop, position.entry),
                        reason=reason or "target1_partial_exit")
@@ -81,8 +83,10 @@ def transition(position: Position, event: str, trade_date: str, price: float | N
                        reason=reason or "trailing_stop_advanced")
     if event in {"STOP_HIT", "T2_HIT", "EXIT"} and state in {TradeState.OPEN, TradeState.PARTIAL, TradeState.TRAILING}:
         exit_price = price if price is not None else (position.stop if event == "STOP_HIT" else position.target2)
+        sold = position.remaining_quantity
         return replace(position, state=TradeState.CLOSED, updated_date=trade_date,
                        realised_quantity=position.quantity, remaining_quantity=0.0,
+                       realised_pnl=position.realised_pnl + sold * (exit_price - position.entry),
                        last_price=exit_price, exit_price=exit_price,
                        reason=reason or event.lower())
     if event == "CANCEL" and state in {TradeState.WATCH, TradeState.READY}:

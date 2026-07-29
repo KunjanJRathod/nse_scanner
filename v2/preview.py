@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from .candidates import Candidate
 from .freshness import FreshnessStatus
+from .portfolio_risk import Allocation
 
 
 HORIZON_LABELS = {
@@ -49,6 +50,7 @@ def render_candidate_preview(
     freshness: FreshnessStatus | None = None,
     evaluated: int | None = None,
     max_candidates: int = 5,
+    allocations: dict[tuple[str, str], Allocation] | None = None,
 ) -> str:
     """Render only the best actionable candidates; keep below Telegram's size limit."""
     rows = [candidate for candidates in grouped.values() for candidate in candidates]
@@ -69,6 +71,7 @@ def render_candidate_preview(
 
     for rank, candidate in enumerate(shown, start=1):
         metric = candidate.metrics
+        allocation = (allocations or {}).get((candidate.symbol, candidate.horizon))
         daily = "Bullish" if metric.get("daily_bullish") else "Not aligned"
         weekly = "Bullish" if metric.get("weekly_bullish") else "Not aligned"
         lines.extend([
@@ -82,6 +85,9 @@ def render_candidate_preview(
             f"Target 1: {_price(candidate.target1)} | Target 2: {_price(candidate.target2)}",
             f"Risk: {_price(candidate.entry - candidate.stop)}/share",
             f"Reward to T1: {candidate.reward_risk_t1:.2f}R | Reward to T2: {candidate.reward_risk_t2:.2f}R",
+            (f"Proposed Quantity: {allocation.quantity} | Capital: {_price(allocation.entry_notional)} | "
+             f"Initial Risk: {_price(allocation.initial_risk)}"
+             if allocation else "Allocation: portfolio capacity is currently unavailable."),
             "",
             "Hybrid Hull (fixed):",
             f"Daily: {daily} — Hull55 / HMA21 / HMA51",
@@ -95,6 +101,6 @@ def render_candidate_preview(
         lines.append(f"Showing the strongest {len(shown)} of {len(rows)} qualified candidates.")
     lines.extend([
         "Scanner rule: no entry unless the stated trigger is reached.",
-        "Capital allocation and quantity are not automatic.",
+        "Quantity follows the configured ₹3,00,000 risk limits; entry remains manual.",
     ])
     return "\n".join(lines)
