@@ -80,7 +80,7 @@ def run_daily(
     if not indices.empty:
         normalized = indices["index_name"].astype(str).str.upper()
         preferred = indices[normalized.isin(["NIFTY 500", "NIFTY 50"])]
-        if not preferred.empty:
+        if not preferred.empty and preferred.groupby("index_name")["trade_date"].nunique().max() >= 200:
             preferred_names = preferred["index_name"].astype(str).str.upper()
             chosen = "NIFTY 500" if (preferred_names == "NIFTY 500").any() else "NIFTY 50"
             benchmark = preferred[preferred_names == chosen].copy()
