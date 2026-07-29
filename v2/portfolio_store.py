@@ -18,6 +18,7 @@ CREATE TABLE IF NOT EXISTS v2_positions (
     created_date TEXT NOT NULL,
     updated_date TEXT NOT NULL,
     entry REAL NOT NULL,
+    initial_stop REAL NOT NULL,
     stop REAL NOT NULL,
     target1 REAL NOT NULL,
     target2 REAL NOT NULL,
@@ -73,6 +74,10 @@ class PortfolioStore:
     def initialize(self) -> None:
         with self.connect() as conn:
             conn.executescript(SCHEMA)
+            columns = {row["name"] for row in conn.execute("PRAGMA table_info(v2_positions)")}
+            if "initial_stop" not in columns:
+                conn.execute("ALTER TABLE v2_positions ADD COLUMN initial_stop REAL")
+                conn.execute("UPDATE v2_positions SET initial_stop=stop WHERE initial_stop IS NULL")
 
     def save_position(self, position: Position, event_type: str,
                       previous_state: TradeState | None = None,
@@ -81,12 +86,17 @@ class PortfolioStore:
         payload["state"] = position.state.value
         with self.connect() as conn:
             conn.execute(
-                """INSERT INTO v2_positions VALUES (
+                """INSERT INTO v2_positions (
+                    trade_id,symbol,horizon,state,created_date,updated_date,
+                    entry,initial_stop,stop,target1,target2,quantity,remaining_quantity,
+                    realised_quantity,last_price,exit_price,reason
+                ) VALUES (
                     :trade_id,:symbol,:horizon,:state,:created_date,:updated_date,
-                    :entry,:stop,:target1,:target2,:quantity,:remaining_quantity,
+                    :entry,:initial_stop,:stop,:target1,:target2,:quantity,:remaining_quantity,
                     :realised_quantity,:last_price,:exit_price,:reason)
                    ON CONFLICT(trade_id) DO UPDATE SET
                     state=excluded.state, updated_date=excluded.updated_date,
+                    initial_stop=COALESCE(v2_positions.initial_stop, excluded.initial_stop),
                     stop=excluded.stop, remaining_quantity=excluded.remaining_quantity,
                     realised_quantity=excluded.realised_quantity,
                     last_price=excluded.last_price, exit_price=excluded.exit_price,
@@ -116,6 +126,23 @@ class PortfolioStore:
             rows = conn.execute(
                 "SELECT * FROM v2_positions WHERE state NOT IN (?,?) ORDER BY created_date, trade_id",
                 closed,
+            ).fetchall()
+        result = []
+        for row in rows:
+            data = dict(row)
+            data["state"] = TradeState(data["state"])
+            result.append(Position(**data))
+        return result
+
+    def positions_for_daily_report(self, trade_date: str) -> list[Position]:
+        """All active positions plus any closed/cancelled on this completed session."""
+        closed = (TradeState.CLOSED.value, TradeState.CANCELLED.value)
+        with self.connect() as conn:
+            rows = conn.execute(
+                """SELECT * FROM v2_positions
+                   WHERE state NOT IN (?, ?) OR updated_date=?
+                   ORDER BY created_date, trade_id""",
+                (*closed, trade_date),
             ).fetchall()
         result = []
         for row in rows:

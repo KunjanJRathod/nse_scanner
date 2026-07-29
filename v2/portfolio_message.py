@@ -1,42 +1,76 @@
-"""Render the persistent-position update (Message 2) for NSE Scanner V2."""
+"""Telegram Message 2: persistent V2 position lifecycle report."""
 from __future__ import annotations
 
 from collections.abc import Iterable
+from datetime import date
+
+import pandas as pd
 
 from .lifecycle import Position, TradeState
+from .preview import HORIZON_LABELS
 
 
-def _fmt(value: float | None) -> str:
-    return "-" if value is None else f"{value:.2f}"
+def _price(value: float | None) -> str:
+    return "-" if value is None else f"₹{value:,.2f}"
+
+
+def _sessions_held(position: Position, trade_date: str) -> int:
+    start, end = pd.Timestamp(position.created_date), pd.Timestamp(trade_date)
+    return max(0, len(pd.bdate_range(start, end)) - 1)
+
+
+def _current_r(position: Position) -> str:
+    if position.last_price is None or position.initial_stop >= position.entry:
+        return "-"
+    return f"{(position.last_price - position.entry) / (position.entry - position.initial_stop):+.2f}R"
+
+
+def _action(position: Position) -> str:
+    actions = {
+        TradeState.WATCH: "Wait. The setup is being monitored; do not enter yet.",
+        TradeState.READY: "Buy only after the entry trigger is reached.",
+        TradeState.OPEN: "No change. The original protective stop remains active.",
+        TradeState.PARTIAL: "Target 1 is complete. Hold the balance with the current stop.",
+        TradeState.TRAILING: "Hold while price remains above the trailing stop.",
+        TradeState.CLOSED: f"Closed — {position.reason.replace('_', ' ')}.",
+        TradeState.CANCELLED: "Cancelled before entry; do not buy this setup.",
+    }
+    return actions[position.state]
 
 
 def render_portfolio_message(positions: Iterable[Position], trade_date: str) -> str:
-    rows = sorted(positions, key=lambda p: (p.horizon, p.symbol, p.trade_id))
-    lines = [f"V2 POSITION UPDATE | {trade_date}"]
+    rows = sorted(positions, key=lambda p: (p.created_date, p.symbol, p.trade_id))
+    active = [p for p in rows if p.state not in {TradeState.CLOSED, TradeState.CANCELLED}]
+    pending = [p for p in active if p.state in {TradeState.WATCH, TradeState.READY}]
+    lines = [
+        "📌 KJ PORTFOLIO LIFECYCLE",
+        f"Trade Date: {trade_date}",
+        f"Open Positions: {len(active)} | Pending Setups: {len(pending)}",
+        "", "━━━━━━━━━━━━━━━━━━",
+    ]
     if not rows:
-        return "\n".join(lines + ["No active or recently updated positions."])
+        return "\n".join(lines + ["No active positions or lifecycle changes today."])
 
-    current_horizon: str | None = None
     for position in rows:
-        if position.horizon != current_horizon:
-            current_horizon = position.horizon
-            lines.extend(["", f"[{current_horizon}]"])
-        quantity_text = f"{position.remaining_quantity:g}/{position.quantity:g}"
-        lines.append(
-            f"{position.symbol} | {position.state.value} | Last {_fmt(position.last_price)} | "
-            f"SL {_fmt(position.stop)} | T1 {_fmt(position.target1)} | "
-            f"T2 {_fmt(position.target2)} | Qty {quantity_text}"
-        )
-        lines.append(f"Reason: {position.reason} | Trade ID: {position.trade_id[:8]}")
+        quantity = f"{position.remaining_quantity:g}/{position.quantity:g} open"
+        lines.extend([
+            f"Trade ID: {position.trade_id}",
+            f"Symbol: {position.symbol}",
+            f"Horizon: {HORIZON_LABELS.get(position.horizon, position.horizon)}",
+            f"State: {position.state.value}",
+            "",
+            f"Entry: {_price(position.entry)} | Current Close: {_price(position.last_price)}",
+            f"Initial Stop: {_price(position.initial_stop)} | Current Stop: {_price(position.stop)}",
+            f"Target 1: {_price(position.target1)} | Target 2: {_price(position.target2)}",
+            f"Current R: {_current_r(position)} | Holding Period: {_sessions_held(position, trade_date)} sessions",
+            f"Quantity: {quantity}",
+            "", f"Action: {_action(position)}", "━━━━━━━━━━━━━━━━━━",
+        ])
     return "\n".join(lines)
 
 
 def positions_for_message(before: Iterable[Position], after: Iterable[Position]) -> list[Position]:
     """Include every active position plus positions closed/cancelled on this run."""
     previous = {p.trade_id: p for p in before}
-    selected: list[Position] = []
-    for position in after:
-        changed = previous.get(position.trade_id) != position
-        if position.state not in {TradeState.CLOSED, TradeState.CANCELLED} or changed:
-            selected.append(position)
-    return selected
+    return [p for p in after if p.state not in {TradeState.CLOSED, TradeState.CANCELLED}
+            or previous.get(p.trade_id) != p]

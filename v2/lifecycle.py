@@ -25,6 +25,7 @@ class Position:
     created_date: str
     updated_date: str
     entry: float
+    initial_stop: float
     stop: float
     target1: float
     target2: float
@@ -44,7 +45,7 @@ def new_position(symbol: str, horizon: str, trade_date: str, entry: float, stop:
         raise ValueError("quantity must be positive")
     return Position(
         trade_id=str(uuid4()), symbol=symbol, horizon=horizon, state=TradeState.WATCH,
-        created_date=trade_date, updated_date=trade_date, entry=entry, stop=stop,
+        created_date=trade_date, updated_date=trade_date, entry=entry, initial_stop=stop, stop=stop,
         target1=target1, target2=target2, quantity=quantity,
         remaining_quantity=quantity,
     )

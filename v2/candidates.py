@@ -5,6 +5,7 @@ from dataclasses import asdict, dataclass
 
 import pandas as pd
 
+from .indicators import fixed_hybrid_hull_signals
 from .participation import evaluate_participation
 from .setups import breakout_signal, compression_signal, pullback_signal
 from .trade_plan import build_long_trade_plan
@@ -26,7 +27,7 @@ class Candidate:
     target2: float
     reward_risk_t1: float
     reward_risk_t2: float
-    metrics: dict[str, float]
+    metrics: dict[str, float | bool]
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -53,6 +54,7 @@ def evaluate_candidate(
     setup = max(signals, key=lambda signal: signal.score)
     participation = evaluate_participation(data)
     plan = build_long_trade_plan(data)
+    hybrid = fixed_hybrid_hull_signals(data)
 
     regime_score = {"BULL": 100.0, "NEUTRAL": 55.0, "BEAR": 0.0}.get(regime.upper(), 0.0)
     score = 0.45 * setup.score + 0.25 * participation.score + 0.20 * regime_score
@@ -73,10 +75,23 @@ def evaluate_candidate(
     if stale_data:
         reasons_against.append("stale_data_hard_override")
 
-    hard_block = stale_data or regime.upper() == "BEAR" or not plan.valid
+    if not hybrid["daily_bullish"]:
+        reasons_against.append("daily_hybrid_hull_not_aligned")
+    if not hybrid["weekly_bullish"]:
+        reasons_against.append("weekly_hma21_hma51_not_aligned")
+    if not hybrid["kama_rising"]:
+        reasons_against.append("kama30_not_rising")
+    if hybrid["stretched"]:
+        reasons_against.append("extended_above_hybrid_hull")
+    if hybrid["chop"]:
+        reasons_against.append("hybrid_hull_chop")
+    hard_block = (stale_data or regime.upper() == "BEAR" or not plan.valid
+                  or not hybrid["daily_bullish"] or not hybrid["weekly_bullish"]
+                  or not hybrid["kama_rising"] or hybrid["stretched"] or hybrid["chop"])
     selected = not hard_block and setup.passed and score >= minimum_score
     metrics = dict(setup.metrics)
     metrics.update(participation.metrics)
+    metrics.update(hybrid)
 
     trade_date = pd.Timestamp(data.iloc[-1]["trade_date"]).date().isoformat() if not data.empty else ""
     return Candidate(

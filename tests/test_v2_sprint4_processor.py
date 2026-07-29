@@ -63,7 +63,9 @@ def test_partial_position_trails_by_horizon_atr():
 def test_message_two_contains_position_state_and_levels():
     position = replace(open_position(), last_price=105)
     message = render_portfolio_message([position], "2026-01-03")
-    assert "V2 POSITION UPDATE" in message
-    assert "TEST | OPEN" in message
-    assert "SL 95.00" in message
-    assert "T2 120.00" in message
+    assert "📌 KJ PORTFOLIO LIFECYCLE" in message
+    assert "Symbol: TEST" in message
+    assert "State: OPEN" in message
+    assert "Initial Stop: ₹95.00" in message
+    assert "Target 2: ₹120.00" in message
+    assert position.trade_id in message

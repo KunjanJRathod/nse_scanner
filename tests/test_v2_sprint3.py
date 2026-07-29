@@ -60,7 +60,10 @@ def test_preview_contains_trade_levels_and_reasons():
     grouped = rank_candidates([candidate])
     text = render_candidate_preview(grouped, "BULL", candidate.trade_date)
     if candidate.selected:
-        assert "Entry" in text
-        assert "For:" in text
+        assert "📊 KJ NSE SCANNER V2" in text
+        assert "Entry Trigger:" in text
+        assert "Hybrid Hull (fixed):" in text
+        assert "EMA" not in text
+        assert "ADX" not in text
     else:
-        assert "No fresh candidates" in text
+        assert "No new candidates met" in text

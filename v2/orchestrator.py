@@ -120,9 +120,12 @@ def run_daily(
     }
     process_portfolio_day(store, run_date.isoformat(), latest_bars)
     portfolio_positions = store.open_positions()
+    report_positions = store.positions_for_daily_report(run_date.isoformat())
     warning = _warning_header(freshness, benchmark_source)
-    candidate_message = warning + render_candidate_preview(ranked, regime, run_date.isoformat())
-    portfolio_message = warning + render_portfolio_message(portfolio_positions, run_date.isoformat())
+    candidate_message = warning + render_candidate_preview(
+        ranked, regime, run_date.isoformat(), freshness=freshness, evaluated=len(candidates),
+    )
+    portfolio_message = warning + render_portfolio_message(report_positions, run_date.isoformat())
     delivery = send_messages([candidate_message, portfolio_message], enabled=send_telegram)
     return DailyRunResult(
         trade_date=run_date.isoformat(), regime=regime,
