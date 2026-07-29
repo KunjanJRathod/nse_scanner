@@ -1,7 +1,7 @@
 {
   "PEL": {
     "symbol": "PEL",
-    "collected_at": "2026-07-29T03:50:29.089227",
+    "collected_at": "2026-07-29T17:35:45.437562",
     "days_back": 30,
     "announcements": [],
     "deals": [],
@@ -15,7 +15,7 @@
   },
   "CASHIETF": {
     "symbol": "CASHIETF",
-    "collected_at": "2026-07-29T03:50:33.261132",
+    "collected_at": "2026-07-29T17:35:49.598823",
     "days_back": 30,
     "announcements": [],
     "deals": [],
@@ -29,7 +29,7 @@
   },
   "EMCURE": {
     "symbol": "EMCURE",
-    "collected_at": "2026-07-29T03:50:37.451557",
+    "collected_at": "2026-07-29T17:35:53.884192",
     "days_back": 30,
     "announcements": [
       {
@@ -144,23 +144,9 @@
     "deal_count": 0,
     "headline_count": 0
   },
-  "KIRLFER": {
-    "symbol": "KIRLFER",
-    "collected_at": "2026-07-29T03:50:42.332275",
-    "days_back": 30,
-    "announcements": [],
-    "deals": [],
-    "headlines": [],
-    "flags": [],
-    "news_tone": "NEUTRAL",
-    "has_news": false,
-    "ann_count": 0,
-    "deal_count": 0,
-    "headline_count": 0
-  },
   "GPTHEALTH": {
     "symbol": "GPTHEALTH",
-    "collected_at": "2026-07-29T03:50:46.536003",
+    "collected_at": "2026-07-29T17:35:58.805916",
     "days_back": 30,
     "announcements": [
       {
@@ -232,11 +218,100 @@
     "deal_count": 0,
     "headline_count": 0
   },
-  "MAXIND": {
-    "symbol": "MAXIND",
-    "collected_at": "2026-07-29T03:50:50.846371",
+  "KIRLFER": {
+    "symbol": "KIRLFER",
+    "collected_at": "2026-07-29T17:36:03.226682",
+    "days_back": 30,
+    "announcements": [],
+    "deals": [],
+    "headlines": [],
+    "flags": [],
+    "news_tone": "NEUTRAL",
+    "has_news": false,
+    "ann_count": 0,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "INDOAMIN": {
+    "symbol": "INDOAMIN",
+    "collected_at": "2026-07-29T17:36:07.629665",
     "days_back": 30,
     "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "INDOAMIN",
+        "date": "21-Jul-2026 21:34:59",
+        "subject": "Action(s) taken or orders passed",
+        "type": "ORDER_WIN",
+        "attachment": "https://nsearchives.nseindia.com/corporate/INDOAMINES_21072026213326_Stock_IntimationIAL.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "INDOAMIN",
+        "date": "17-Jul-2026 16:23:41",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/INDOAMINES_17072026162325_OutcomeofPostalBallot_cd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "INDOAMIN",
+        "date": "11-Jul-2026 17:26:15",
+        "subject": "Appointment",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/INDOAMINES_11072026172600_OutcomeCircular_Resolution.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "INDOAMIN",
+        "date": "10-Jul-2026 11:36:13",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/INDOAMINES_10072026113606_Indo_Amines_Limited_Reg_74.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "INDOAMIN",
+        "date": "01-Jul-2026 10:49:28",
+        "subject": "Copy of Newspaper Publication",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/INDOAMINES_01072026104922_Newspaper_Publication_IEPF_Notice_18-19.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "INDOAMIN",
+        "date": "29-Jun-2026 17:23:38",
+        "subject": "Trading Window",
+        "type": "ORDER_WIN",
+        "attachment": "https://nsearchives.nseindia.com/corporate/INDOAMINES_29062026172308_Trading_Window_Closure_letter.pdf"
+      }
+    ],
+    "deals": [],
+    "headlines": [],
+    "flags": [
+      "ANN:ORDER_WIN — Action(s) taken or orders passed",
+      "ANN:ORDER_WIN — Trading Window",
+      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
+    ],
+    "news_tone": "NEUTRAL",
+    "has_news": true,
+    "ann_count": 6,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "MAXIND": {
+    "symbol": "MAXIND",
+    "collected_at": "2026-07-29T17:36:12.490352",
+    "days_back": 30,
+    "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MAXIND",
+        "date": "29-Jul-2026 12:49:21",
+        "subject": "Copy of Newspaper Publication",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MAXIND_29072026124909_MaxIndiaIntimationNewspaperJuly282026.pdf"
+      },
       {
         "source": "NSE_ANNOUNCEMENT",
         "symbol": "MAXIND",
@@ -374,13 +449,13 @@
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 16,
+    "ann_count": 17,
     "deal_count": 0,
     "headline_count": 0
   },
   "NESTLEIND": {
     "symbol": "NESTLEIND",
-    "collected_at": "2026-07-29T03:50:55.469264",
+    "collected_at": "2026-07-29T17:36:17.030936",
     "days_back": 30,
     "announcements": [
       {
@@ -478,7 +553,7 @@
   },
   "SGFIN": {
     "symbol": "SGFIN",
-    "collected_at": "2026-07-29T03:50:59.714649",
+    "collected_at": "2026-07-29T17:36:21.768702",
     "days_back": 30,
     "announcements": [
       {
@@ -655,7 +730,7 @@
   },
   "SJS": {
     "symbol": "SJS",
-    "collected_at": "2026-07-29T03:51:04.095109",
+    "collected_at": "2026-07-29T17:36:26.349776",
     "days_back": 30,
     "announcements": [
       {
@@ -720,7 +795,7 @@
   },
   "AMANTA": {
     "symbol": "AMANTA",
-    "collected_at": "2026-07-29T03:51:08.845987",
+    "collected_at": "2026-07-29T17:36:30.787539",
     "days_back": 30,
     "announcements": [
       {
@@ -775,31 +850,32 @@
     "deal_count": 0,
     "headline_count": 0
   },
-  "APCOTEXIND": {
-    "symbol": "APCOTEXIND",
-    "collected_at": "2026-07-29T03:51:13.032668",
+  "BODALCHEM": {
+    "symbol": "BODALCHEM",
+    "collected_at": "2026-07-29T17:36:35.840957",
     "days_back": 30,
     "announcements": [
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "APCOTEXIND",
-        "date": "23-Jul-2026 17:23:39",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/APCOTEXIND_23072026172326_Intimation_of_Concall_-_signed.pdf"
+        "symbol": "BODALCHEM",
+        "date": "06-Jul-2026 11:05:47",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/BODALCHEM_06072026110412_Bodal_Chem_06_07_2026_Reg_74_5.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "APCOTEXIND",
-        "date": "06-Jul-2026 17:35:16",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/APCOTEXIND_06072026173507_Covering_-_74-5_-_signed.pdf"
+        "symbol": "BODALCHEM",
+        "date": "29-Jun-2026 11:22:50",
+        "subject": "Trading Window",
+        "type": "ORDER_WIN",
+        "attachment": "https://nsearchives.nseindia.com/corporate/BODALCHEM_29062026111753_Bodal_Chem_29_06_2026_Trading_Window_Closure.pdf"
       }
     ],
     "deals": [],
     "headlines": [],
     "flags": [
+      "ANN:ORDER_WIN — Trading Window",
       "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
     ],
     "news_tone": "NEUTRAL",
@@ -810,9 +886,17 @@
   },
   "ARTEMISMED": {
     "symbol": "ARTEMISMED",
-    "collected_at": "2026-07-29T03:51:17.411296",
+    "collected_at": "2026-07-29T17:36:40.219282",
     "days_back": 30,
     "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "ARTEMISMED",
+        "date": "29-Jul-2026 12:47:59",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/ARTEMISMED_29072026124501_Earnings_Conference_Call_04_08_2026.pdf"
+      },
       {
         "source": "NSE_ANNOUNCEMENT",
         "symbol": "ARTEMISMED",
@@ -912,418 +996,179 @@
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 11,
+    "ann_count": 12,
     "deal_count": 0,
     "headline_count": 0
   },
-  "SHOPERSTOP": {
-    "symbol": "SHOPERSTOP",
-    "collected_at": "2026-07-29T03:51:22.192958",
+  "CREDITACC": {
+    "symbol": "CREDITACC",
+    "collected_at": "2026-07-29T17:36:44.687689",
     "days_back": 30,
     "announcements": [
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "28-Jul-2026 16:23:04",
+        "symbol": "CREDITACC",
+        "date": "29-Jul-2026 16:54:29",
         "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_28072026162152_Q1_FY_27_CoverletterTranscript_signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_29072026165409_Transcript.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "24-Jul-2026 17:23:11",
+        "symbol": "CREDITACC",
+        "date": "25-Jul-2026 16:55:52",
         "subject": "Copy of Newspaper Publication",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_24072026172235_SE_Letter_Newpaper_Adv_July_242026_Signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_25072026165537_NewspaperAdvertisement.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "23-Jul-2026 18:56:51",
-        "subject": "Shareholders meeting",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_23072026185625_Reg44Disclosurefinal.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 18:02:12",
+        "symbol": "CREDITACC",
+        "date": "24-Jul-2026 20:02:58",
         "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026180040_SEdisclosure.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_24072026200249_CAGL_InvestorCallOutcome_CallRecording.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 17:21:47",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026171954_SEPressreleaseinvtpresentatn.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 17:21:47",
+        "symbol": "CREDITACC",
+        "date": "24-Jul-2026 18:08:11",
         "subject": "Press Release",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026171930_SEPressreleaseinvtpresentatn.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_24072026180802_PressRelease.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 17:21:47",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026171505_BMOutcome22072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 17:21:47",
+        "symbol": "CREDITACC",
+        "date": "24-Jul-2026 18:05:35",
         "subject": "Investor Presentation",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026172011_SEPressreleaseinvtpresentatn.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_24072026180526_InvestorPresentation__2_.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 15:06:04",
-        "subject": "ESOP/ESOS/ESPS",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026150309_NRCoutcome22072026.pdf"
+        "symbol": "CREDITACC",
+        "date": "24-Jul-2026 18:01:20",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_24072026175853_FinalOutcome.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 15:06:04",
-        "subject": "ESOP/ESOS/ESPS",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026150449_NRCoutcome22072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "22-Jul-2026 14:24:04",
-        "subject": "Shareholders meeting",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_22072026142320_Proceedingsof29thAGM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "18-Jul-2026 10:13:28",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_18072026101309_NewratingsESG_-_July_2026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "15-Jul-2026 15:34:42",
+        "symbol": "CREDITACC",
+        "date": "22-Jul-2026 19:14:15",
         "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_15072026153359_SE_Letter_Investor_Call_Invite_Intimation_Q1_FY27_signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_22072026191402_22072026_InvesterCall_Intimation.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "10-Jul-2026 19:05:32",
-        "subject": "General Updates",
+        "symbol": "CREDITACC",
+        "date": "20-Jul-2026 19:05:04",
+        "subject": "Allotment of Securities",
+        "type": "FUNDRAISING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_20072026190402_CAGL_SE_ESOPAllotment_20072026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CREDITACC",
+        "date": "17-Jul-2026 17:36:49",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_10072026190321_SEIntimationonsubmissionofapplication.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_17072026173634_CA_Grameen_Investor_Call_Intimation.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "10-Jul-2026 19:05:32",
-        "subject": "Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_10072026190401_SEIntimationonsubmissionofapplication.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "09-Jul-2026 12:16:44",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_09072026121301_Outcomereclassification09072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHOPERSTOP",
-        "date": "06-Jul-2026 10:52:39",
+        "symbol": "CREDITACC",
+        "date": "08-Jul-2026 18:47:48",
         "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
         "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHOPERSTOP_06072026104723_Reg_74_5__letter_30062026_Signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_08072026184738_Reg_74_30062026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CREDITACC",
+        "date": "06-Jul-2026 20:46:49",
+        "subject": "ESOP/ESOS/ESPS",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_06072026204636_CAGL_SE_ESOPAllotment_06072026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CREDITACC",
+        "date": "05-Jul-2026 21:06:47",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_05072026210624_Voting_results.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CREDITACC",
+        "date": "03-Jul-2026 21:44:43",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_03072026214413_CAGL_AGMOutcome_03072026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CREDITACC",
+        "date": "03-Jul-2026 19:27:56",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CREDITACC_03072026192701_InterimBusinessUpdate.pdf"
       }
     ],
     "deals": [],
     "headlines": [],
     "flags": [
+      "ANN:FUNDRAISING — Allotment of Securities",
       "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 17,
+    "ann_count": 14,
     "deal_count": 0,
     "headline_count": 0
   },
-  "SHYAMMETL": {
-    "symbol": "SHYAMMETL",
-    "collected_at": "2026-07-29T03:51:26.489167",
+  "BLSE": {
+    "symbol": "BLSE",
+    "collected_at": "2026-07-29T17:36:49.587828",
     "days_back": 30,
     "announcements": [
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "29-Jul-2026 08:56:19",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_29072026085602_SMELPressRelease29072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "28-Jul-2026 08:42:09",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_28072026084150_SMELPressRelease28072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "24-Jul-2026 13:39:56",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_24072026133935_SMELTranscriptFinal.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "23-Jul-2026 15:08:11",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_23072026150757_SMELTDSIntimation23072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "22-Jul-2026 16:10:36",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_22072026161021_ClarificationonOutcomeF.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "21-Jul-2026 18:37:13",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_21072026183704_SmelOutcomeofConCal21072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "21-Jul-2026 11:04:59",
-        "subject": "Copy of Newspaper Publication",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_21072026110446_SmelNewspaper21072026F.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 17:30:31",
-        "subject": "Investor Presentation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026173013_SMELInvestorsPresentation20072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 13:33:05",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026133239_SMELPressRelease20072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:55:30",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026125519_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:49:48",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026124910_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:47:02",
-        "subject": "Dividend",
-        "type": "CORPORATE_ACTION",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026124547_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:42:11",
-        "subject": "Record Date",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026124132_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:39:44",
-        "subject": "Dividend",
-        "type": "CORPORATE_ACTION",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026123917_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:36:38",
-        "subject": "Record Date",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026123615_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "20-Jul-2026 12:35:12",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_20072026123344_finaloutcomeofBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "17-Jul-2026 13:48:20",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_17072026134809_SMELIntimationAluminium17072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "16-Jul-2026 10:40:29",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_16072026104019_PressRelease16072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "15-Jul-2026 15:00:42",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_15072026150028_SMELIntimationofInvestorMeet.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "14-Jul-2026 13:13:54",
+        "symbol": "BLSE",
+        "date": "08-Jul-2026 16:15:11",
         "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
         "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_14072026131304_Regulation_74_5_.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_08072026161359_Regulation_74_5__Final_signed.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "06-Jul-2026 18:26:33",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "symbol": "BLSE",
+        "date": "02-Jul-2026 18:44:24",
+        "subject": "Press Release",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_06072026182625_outcomeofinvestormeet.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_02072026184413_PressRelease_02072026_signed.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "06-Jul-2026 11:52:18",
-        "subject": "Monthly Business Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_06072026115204_SMELSalesRelease06072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SHYAMMETL",
-        "date": "30-Jun-2026 11:21:11",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SHYAMMETL_30062026112049_SMELIntimationofInvestorsMeet30062026.pdf"
+        "symbol": "BLSE",
+        "date": "02-Jul-2026 18:25:15",
+        "subject": "Acquisition",
+        "type": "DEAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROJECTSEWA_02072026182502_CompletionofAcquisition_Atyati_02072026_signed.pdf"
       }
     ],
     "deals": [],
     "headlines": [],
     "flags": [
+      "ANN:DEAL — Acquisition",
       "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 23,
-    "deal_count": 0,
-    "headline_count": 0
-  },
-  "SOTL": {
-    "symbol": "SOTL",
-    "collected_at": "2026-07-29T03:51:30.784857",
-    "days_back": 30,
-    "announcements": [
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SOTL",
-        "date": "24-Jul-2026 10:25:18",
-        "subject": "Spurt in Volume",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SOTL_24072026102456_clarificationvolume24072026nse.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SOTL",
-        "date": "23-Jul-2026 17:39:13",
-        "subject": "Spurt in Volume",
-        "type": "GENERAL",
-        "attachment": "-"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SOTL",
-        "date": "14-Jul-2026 16:44:22",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SOTL_14072026164403_reg7630062026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SOTL",
-        "date": "07-Jul-2026 10:16:18",
-        "subject": "Spurt in Volume",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SOTL_07072026101552_clarificationvolume07072026nse.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SOTL",
-        "date": "06-Jul-2026 18:05:39",
-        "subject": "Spurt in Volume",
-        "type": "GENERAL",
-        "attachment": "-"
-      }
-    ],
-    "deals": [],
-    "headlines": [],
-    "flags": [
-      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
-    ],
-    "news_tone": "NEUTRAL",
-    "has_news": true,
-    "ann_count": 5,
+    "ann_count": 3,
     "deal_count": 0,
     "headline_count": 0
   }
