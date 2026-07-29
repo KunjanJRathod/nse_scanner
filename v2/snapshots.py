@@ -38,21 +38,31 @@ def build_market_snapshot(prices: pd.DataFrame, benchmark: pd.DataFrame) -> dict
     bench = benchmark.sort_values("trade_date").copy()
     if len(bench) < 200:
         raise ValueError("Benchmark requires at least 200 sessions")
+    bench["trade_date"] = pd.to_datetime(bench["trade_date"])
     bench["hma55"] = hma(bench["close"], 55)
     bench["sma200"] = bench["close"].rolling(200).mean()
     last = bench.iloc[-1]
-    outcome = classify_market_regime(
-        close=float(last["close"]),
-        hma=float(last["hma55"]),
-        sma200=float(last["sma200"]),
-        breadth50=breadth["pct_above_50"],
-        breadth200=breadth["pct_above_200"],
+    as_of = pd.Timestamp(last["trade_date"])
+    benchmark_for_regime = bench.set_index("trade_date")[["close"]]
+    breadth_for_regime = pd.DataFrame(
+        {
+            "pct_above_50dma": [breadth["pct_above_50"]],
+            "pct_above_200dma": [breadth["pct_above_200"]],
+        },
+        index=pd.DatetimeIndex([as_of]),
     )
+    outcome = classify_market_regime(benchmark_for_regime, breadth_for_regime)
+    reasons = [
+        f"Benchmark is {'above' if outcome.benchmark_above_hma else 'below'} its HMA55",
+        f"HMA55 is {'rising' if outcome.benchmark_hma_rising else 'falling'}",
+        f"{outcome.breadth_above_50dma:.1f}% of eligible stocks are above their 50-day average",
+        f"{outcome.breadth_above_200dma:.1f}% of eligible stocks are above their 200-day average",
+    ]
     return {
         "trade_date": pd.Timestamp(last["trade_date"]).date().isoformat(),
-        "regime": outcome.regime,
+        "regime": outcome.state,
         "score": outcome.score,
-        "reasons": list(outcome.reasons),
+        "reasons": reasons,
         "breadth": breadth,
         "benchmark_close": float(last["close"]),
         "benchmark_hma55": float(last["hma55"]),

@@ -5,6 +5,7 @@ on:
   push:
     branches:
       - develop/v2-multi-horizon
+      - main
     paths:
       - 'market_data/**'
       - 'v2/**'
@@ -18,16 +19,18 @@ jobs:
   validate:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      PYTHONPATH: ${{ github.workspace }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: pip
       - name: Install dependencies
         run: python -m pip install --upgrade pip pandas numpy pytest
       - name: Run all V2 tests
-        run: pytest -q tests/test_v2_data_foundation.py tests/test_v2_indicators_regime.py tests/test_v2_database_snapshots.py
+        run: python -m pytest -q tests/test_v2_data_foundation.py tests/test_v2_indicators_regime.py tests/test_v2_database_snapshots.py
       - name: Restore repository market history and validate Sprint 2
         run: python scripts/complete_sprint2_validation.py
       - name: Upload validation evidence

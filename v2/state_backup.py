@@ -88,7 +88,12 @@ def restore_state_backup(
     if destination.exists() and keep_existing_copy:
         safety = destination.with_suffix(destination.suffix + ".pre_restore")
         shutil.copy2(destination, safety)
-    temporary = destination.with_suffix(destination.suffix + ".restoring")
-    shutil.copy2(backup, temporary)
-    temporary.replace(destination)
+    # SQLite backup avoids replacing an open database file on Windows, while
+    # retaining the existing configured path for the local scheduler.
+    with sqlite3.connect(str(backup)) as source, sqlite3.connect(str(destination)) as target:
+        source.backup(target)
+    with sqlite3.connect(str(destination)) as conn:
+        result = conn.execute("PRAGMA integrity_check").fetchone()[0]
+        if result != "ok":
+            raise RuntimeError(f"restored database integrity check failed: {result}")
     return destination
