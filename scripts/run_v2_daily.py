@@ -8,6 +8,7 @@ from pathlib import Path
 from nse_loader import init_database
 from nse_market_store import restore_prices
 from v2.orchestrator import run_daily
+from v2.portfolio_risk import PortfolioConfig
 
 
 def main() -> int:
@@ -16,6 +17,11 @@ def main() -> int:
     parser.add_argument("--date", default=None)
     parser.add_argument("--top-n", type=int, default=10)
     parser.add_argument("--minimum-score", type=float, default=70.0)
+    parser.add_argument("--capital", type=float, default=300_000.0)
+    parser.add_argument("--risk-per-trade-pct", type=float, default=0.01)
+    parser.add_argument("--max-position-pct", type=float, default=0.20)
+    parser.add_argument("--max-portfolio-risk-pct", type=float, default=0.05)
+    parser.add_argument("--max-open-positions", type=int, default=8)
     parser.add_argument("--restore-snapshots", action="store_true")
     parser.add_argument("--send-telegram", action="store_true")
     parser.add_argument("--output", default="output/v2_daily")
@@ -32,6 +38,13 @@ def main() -> int:
         top_n=args.top_n,
         minimum_score=args.minimum_score,
         send_telegram=args.send_telegram,
+        portfolio_config=PortfolioConfig(
+            capital_base=args.capital,
+            risk_per_trade_pct=args.risk_per_trade_pct,
+            max_position_pct=args.max_position_pct,
+            max_portfolio_risk_pct=args.max_portfolio_risk_pct,
+            max_open_positions=args.max_open_positions,
+        ),
     )
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=True)

@@ -18,12 +18,14 @@ CREATE TABLE IF NOT EXISTS v2_positions (
     created_date TEXT NOT NULL,
     updated_date TEXT NOT NULL,
     entry REAL NOT NULL,
+    initial_stop REAL NOT NULL,
     stop REAL NOT NULL,
     target1 REAL NOT NULL,
     target2 REAL NOT NULL,
     quantity REAL NOT NULL,
     remaining_quantity REAL NOT NULL,
     realised_quantity REAL NOT NULL,
+    realised_pnl REAL NOT NULL DEFAULT 0,
     last_price REAL,
     exit_price REAL,
     reason TEXT NOT NULL
@@ -46,6 +48,23 @@ CREATE TABLE IF NOT EXISTS v2_position_events (
 );
 CREATE INDEX IF NOT EXISTS idx_v2_events_trade
 ON v2_position_events(trade_id, event_id);
+
+CREATE TABLE IF NOT EXISTS v2_portfolio_snapshots (
+    portfolio_date TEXT PRIMARY KEY,
+    capital_base REAL NOT NULL,
+    committed_capital REAL NOT NULL,
+    market_value REAL NOT NULL,
+    realised_pnl REAL NOT NULL,
+    unrealised_pnl REAL NOT NULL,
+    total_pnl REAL NOT NULL,
+    portfolio_return_pct REAL NOT NULL,
+    initial_risk REAL NOT NULL,
+    open_risk_to_stops REAL NOT NULL,
+    open_positions INTEGER NOT NULL,
+    pending_setups INTEGER NOT NULL,
+    snapshot_json TEXT NOT NULL,
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
 
 CREATE TABLE IF NOT EXISTS v2_watchlist_memory (
     symbol TEXT NOT NULL,
@@ -73,6 +92,12 @@ class PortfolioStore:
     def initialize(self) -> None:
         with self.connect() as conn:
             conn.executescript(SCHEMA)
+            columns = {row["name"] for row in conn.execute("PRAGMA table_info(v2_positions)")}
+            if "initial_stop" not in columns:
+                conn.execute("ALTER TABLE v2_positions ADD COLUMN initial_stop REAL")
+                conn.execute("UPDATE v2_positions SET initial_stop=stop WHERE initial_stop IS NULL")
+            if "realised_pnl" not in columns:
+                conn.execute("ALTER TABLE v2_positions ADD COLUMN realised_pnl REAL NOT NULL DEFAULT 0")
 
     def save_position(self, position: Position, event_type: str,
                       previous_state: TradeState | None = None,
@@ -81,14 +106,20 @@ class PortfolioStore:
         payload["state"] = position.state.value
         with self.connect() as conn:
             conn.execute(
-                """INSERT INTO v2_positions VALUES (
+                """INSERT INTO v2_positions (
+                    trade_id,symbol,horizon,state,created_date,updated_date,
+                    entry,initial_stop,stop,target1,target2,quantity,remaining_quantity,
+                    realised_quantity,realised_pnl,last_price,exit_price,reason
+                ) VALUES (
                     :trade_id,:symbol,:horizon,:state,:created_date,:updated_date,
-                    :entry,:stop,:target1,:target2,:quantity,:remaining_quantity,
-                    :realised_quantity,:last_price,:exit_price,:reason)
+                    :entry,:initial_stop,:stop,:target1,:target2,:quantity,:remaining_quantity,
+                    :realised_quantity,:realised_pnl,:last_price,:exit_price,:reason)
                    ON CONFLICT(trade_id) DO UPDATE SET
                     state=excluded.state, updated_date=excluded.updated_date,
+                    initial_stop=COALESCE(v2_positions.initial_stop, excluded.initial_stop),
                     stop=excluded.stop, remaining_quantity=excluded.remaining_quantity,
                     realised_quantity=excluded.realised_quantity,
+                    realised_pnl=excluded.realised_pnl,
                     last_price=excluded.last_price, exit_price=excluded.exit_price,
                     reason=excluded.reason""", payload)
             conn.execute(
@@ -123,6 +154,62 @@ class PortfolioStore:
             data["state"] = TradeState(data["state"])
             result.append(Position(**data))
         return result
+
+    def positions_for_daily_report(self, trade_date: str) -> list[Position]:
+        """All active positions plus any closed/cancelled on this completed session."""
+        closed = (TradeState.CLOSED.value, TradeState.CANCELLED.value)
+        with self.connect() as conn:
+            rows = conn.execute(
+                """SELECT * FROM v2_positions
+                   WHERE state NOT IN (?, ?) OR updated_date=?
+                   ORDER BY created_date, trade_id""",
+                (*closed, trade_date),
+            ).fetchall()
+        result = []
+        for row in rows:
+            data = dict(row)
+            data["state"] = TradeState(data["state"])
+            result.append(Position(**data))
+        return result
+
+    def all_positions(self) -> list[Position]:
+        with self.connect() as conn:
+            rows = conn.execute("SELECT * FROM v2_positions ORDER BY created_date, trade_id").fetchall()
+        result = []
+        for row in rows:
+            data = dict(row)
+            data["state"] = TradeState(data["state"])
+            result.append(Position(**data))
+        return result
+
+    def save_portfolio_snapshot(self, snapshot: object) -> None:
+        from dataclasses import asdict
+        payload = asdict(snapshot)
+        with self.connect() as conn:
+            conn.execute(
+                """INSERT INTO v2_portfolio_snapshots (
+                    portfolio_date,capital_base,committed_capital,market_value,realised_pnl,
+                    unrealised_pnl,total_pnl,portfolio_return_pct,initial_risk,open_risk_to_stops,
+                    open_positions,pending_setups,snapshot_json
+                ) VALUES (
+                    :portfolio_date,:capital_base,:committed_capital,:market_value,:realised_pnl,
+                    :unrealised_pnl,:total_pnl,:portfolio_return_pct,:initial_risk,:open_risk_to_stops,
+                    :open_positions,:pending_setups,:snapshot_json
+                ) ON CONFLICT(portfolio_date) DO UPDATE SET
+                    committed_capital=excluded.committed_capital, market_value=excluded.market_value,
+                    realised_pnl=excluded.realised_pnl, unrealised_pnl=excluded.unrealised_pnl,
+                    total_pnl=excluded.total_pnl, portfolio_return_pct=excluded.portfolio_return_pct,
+                    initial_risk=excluded.initial_risk, open_risk_to_stops=excluded.open_risk_to_stops,
+                    open_positions=excluded.open_positions, pending_setups=excluded.pending_setups,
+                    snapshot_json=excluded.snapshot_json""",
+                {**payload, "snapshot_json": json.dumps(payload)},
+            )
+
+    def latest_portfolio_snapshot(self) -> sqlite3.Row | None:
+        with self.connect() as conn:
+            return conn.execute(
+                "SELECT * FROM v2_portfolio_snapshots ORDER BY portfolio_date DESC LIMIT 1"
+            ).fetchone()
 
     def remember_candidate(self, symbol: str, horizon: str, trade_date: str,
                            score: float, reason: str = "selected_candidate") -> None:

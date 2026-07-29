@@ -6,6 +6,7 @@ import pandas as pd
 from v2.candidates import evaluate_candidate, rank_candidates
 from v2.participation import evaluate_participation
 from v2.preview import render_candidate_preview
+from v2.portfolio_risk import Allocation
 from v2.trade_plan import build_long_trade_plan
 
 
@@ -60,7 +61,21 @@ def test_preview_contains_trade_levels_and_reasons():
     grouped = rank_candidates([candidate])
     text = render_candidate_preview(grouped, "BULL", candidate.trade_date)
     if candidate.selected:
-        assert "Entry" in text
-        assert "For:" in text
+        assert "📊 KJ NSE SCANNER V2" in text
+        assert "Entry Trigger:" in text
+        assert "Hybrid Hull (fixed):" in text
+        assert "EMA" not in text
+        assert "ADX" not in text
     else:
-        assert "No fresh candidates" in text
+        assert "No new candidates met" in text
+
+
+def test_preview_can_show_configured_allocation():
+    candidate = evaluate_candidate("TEST", sample_frame(), regime="BULL", minimum_score=0)
+    candidate = candidate.__class__(**{**candidate.to_dict(), "selected": True})
+    text = render_candidate_preview(
+        {candidate.horizon: [candidate]}, "BULL", candidate.trade_date,
+        allocations={(candidate.symbol, candidate.horizon): Allocation(100, 10_000, 500, "risk_budget_per_trade")},
+    )
+    assert "Proposed Quantity: 100" in text
+    assert "Initial Risk: ₹500.00" in text

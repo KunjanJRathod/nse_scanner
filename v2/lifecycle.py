@@ -25,12 +25,14 @@ class Position:
     created_date: str
     updated_date: str
     entry: float
+    initial_stop: float
     stop: float
     target1: float
     target2: float
     quantity: float
     remaining_quantity: float
     realised_quantity: float = 0.0
+    realised_pnl: float = 0.0
     last_price: float | None = None
     exit_price: float | None = None
     reason: str = "created"
@@ -44,7 +46,7 @@ def new_position(symbol: str, horizon: str, trade_date: str, entry: float, stop:
         raise ValueError("quantity must be positive")
     return Position(
         trade_id=str(uuid4()), symbol=symbol, horizon=horizon, state=TradeState.WATCH,
-        created_date=trade_date, updated_date=trade_date, entry=entry, stop=stop,
+        created_date=trade_date, updated_date=trade_date, entry=entry, initial_stop=stop, stop=stop,
         target1=target1, target2=target2, quantity=quantity,
         remaining_quantity=quantity,
     )
@@ -69,6 +71,7 @@ def transition(position: Position, event: str, trade_date: str, price: float | N
         return replace(position, state=TradeState.PARTIAL, updated_date=trade_date,
                        remaining_quantity=position.remaining_quantity - sold,
                        realised_quantity=position.realised_quantity + sold,
+                       realised_pnl=position.realised_pnl + sold * ((price or position.target1) - position.entry),
                        last_price=price or position.target1,
                        stop=max(position.stop, position.entry),
                        reason=reason or "target1_partial_exit")
@@ -80,8 +83,10 @@ def transition(position: Position, event: str, trade_date: str, price: float | N
                        reason=reason or "trailing_stop_advanced")
     if event in {"STOP_HIT", "T2_HIT", "EXIT"} and state in {TradeState.OPEN, TradeState.PARTIAL, TradeState.TRAILING}:
         exit_price = price if price is not None else (position.stop if event == "STOP_HIT" else position.target2)
+        sold = position.remaining_quantity
         return replace(position, state=TradeState.CLOSED, updated_date=trade_date,
                        realised_quantity=position.quantity, remaining_quantity=0.0,
+                       realised_pnl=position.realised_pnl + sold * (exit_price - position.entry),
                        last_price=exit_price, exit_price=exit_price,
                        reason=reason or event.lower())
     if event == "CANCEL" and state in {TradeState.WATCH, TradeState.READY}:

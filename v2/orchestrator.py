@@ -13,6 +13,8 @@ from .database import V2Database
 from .freshness import FreshnessStatus, assess_freshness
 from .lifecycle import new_position
 from .portfolio_message import render_portfolio_message
+from .portfolio_performance import build_portfolio_snapshot
+from .portfolio_risk import PortfolioConfig, allocate_long_position
 from .portfolio_store import PortfolioStore
 from .preview import render_candidate_preview
 from .snapshots import build_market_snapshot
@@ -32,6 +34,7 @@ class DailyRunResult:
     candidate_message: str
     portfolio_message: str
     delivery: DeliveryResult
+    portfolio_snapshot: dict
 
     def to_dict(self) -> dict:
         return asdict(self)
@@ -62,6 +65,7 @@ def run_daily(
     top_n: int = 10,
     minimum_score: float = 70.0,
     send_telegram: bool = False,
+    portfolio_config: PortfolioConfig = PortfolioConfig(),
 ) -> DailyRunResult:
     run_date = pd.Timestamp(as_of or date.today()).date()
     database = V2Database(db_path)
@@ -76,7 +80,7 @@ def run_daily(
     if not indices.empty:
         normalized = indices["index_name"].astype(str).str.upper()
         preferred = indices[normalized.isin(["NIFTY 500", "NIFTY 50"])]
-        if not preferred.empty:
+        if not preferred.empty and preferred.groupby("index_name")["trade_date"].nunique().max() >= 200:
             preferred_names = preferred["index_name"].astype(str).str.upper()
             chosen = "NIFTY 500" if (preferred_names == "NIFTY 500").any() else "NIFTY 50"
             benchmark = preferred[preferred_names == chosen].copy()
@@ -100,18 +104,34 @@ def run_daily(
     store = PortfolioStore(db_path)
     store.initialize()
     existing = _existing_keys(store)
+    existing_at_start = set(existing)
     created = 0
+    allocations = {}
+    committed = store.open_positions()
+    committed_capital = sum(p.quantity * p.entry for p in committed)
+    committed_risk = sum(p.quantity * (p.entry - p.initial_stop) for p in committed)
     for candidate in selected:
         store.remember_candidate(candidate.symbol, candidate.horizon, candidate.trade_date, candidate.score)
         key = (candidate.symbol, candidate.horizon)
         if key in existing:
             continue
+        allocation = allocate_long_position(
+            candidate.entry, candidate.stop, committed_capital=committed_capital,
+            committed_risk=committed_risk, committed_positions=len(committed), config=portfolio_config,
+        )
+        if allocation.quantity <= 0:
+            continue
+        allocations[key] = allocation
         position = new_position(
             candidate.symbol, candidate.horizon, candidate.trade_date,
             candidate.entry, candidate.stop, candidate.target1, candidate.target2,
+            quantity=allocation.quantity,
         )
         store.save_position(position, "CREATE")
         existing.add(key)
+        committed.append(position)
+        committed_capital += allocation.entry_notional
+        committed_risk += allocation.initial_risk
         created += 1
 
     latest_bars = {
@@ -120,9 +140,22 @@ def run_daily(
     }
     process_portfolio_day(store, run_date.isoformat(), latest_bars)
     portfolio_positions = store.open_positions()
+    report_positions = store.positions_for_daily_report(run_date.isoformat())
+    portfolio_snapshot = build_portfolio_snapshot(
+        store.all_positions(), run_date.isoformat(), portfolio_config.capital_base,
+    )
+    store.save_portfolio_snapshot(portfolio_snapshot)
     warning = _warning_header(freshness, benchmark_source)
-    candidate_message = warning + render_candidate_preview(ranked, regime, run_date.isoformat())
-    portfolio_message = warning + render_portfolio_message(portfolio_positions, run_date.isoformat())
+    fresh_allocated = [
+        candidate for candidate in selected
+        if (candidate.symbol, candidate.horizon) not in existing_at_start
+        and (candidate.symbol, candidate.horizon) in allocations
+    ]
+    candidate_message = warning + render_candidate_preview(
+        rank_candidates(fresh_allocated, top_n=top_n), regime, run_date.isoformat(),
+        freshness=freshness, evaluated=len(candidates), allocations=allocations,
+    )
+    portfolio_message = warning + render_portfolio_message(report_positions, run_date.isoformat())
     delivery = send_messages([candidate_message, portfolio_message], enabled=send_telegram)
     return DailyRunResult(
         trade_date=run_date.isoformat(), regime=regime,
@@ -130,4 +163,5 @@ def run_daily(
         evaluated=len(candidates), selected=len(selected), created_positions=created,
         portfolio_positions=len(portfolio_positions), candidate_message=candidate_message,
         portfolio_message=portfolio_message, delivery=delivery,
+        portfolio_snapshot=portfolio_snapshot.to_dict(),
     )

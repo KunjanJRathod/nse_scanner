@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from v2.indicators import atr, hma, hybrid_hull, relative_strength_return, wma
+from v2.indicators import atr, fixed_hybrid_hull_signals, hma, hybrid_hull, relative_strength_return, wma
 from v2.regime import classify_market_regime, rank_relative_strength
 
 
@@ -36,6 +36,23 @@ def test_hybrid_hull_returns_positive_state_in_strong_uptrend():
     frame = pd.DataFrame({"close": close})
     result = hybrid_hull(frame, fast=21, slow=55)
     assert result.iloc[-1]["hybrid_hull_state"] == 1
+
+
+def test_fixed_hybrid_hull_uses_agreed_parameters_and_confirms_uptrend():
+    dates = pd.bdate_range("2025-01-01", periods=300)
+    close = np.linspace(100.0, 220.0, len(dates))
+    frame = pd.DataFrame({
+        "trade_date": dates,
+        "open": close - 0.5,
+        "high": close + 1.0,
+        "low": close - 1.0,
+        "close": close,
+    })
+    result = fixed_hybrid_hull_signals(frame)
+    assert result["daily_bullish"]
+    assert result["weekly_bullish"]
+    assert result["kama_rising"]
+    assert result["trail_stop"] == pytest.approx(result["hull55"] - 3.5 * result["atr14"], abs=0.02)
 
 
 def test_relative_strength_return_is_excess_return():

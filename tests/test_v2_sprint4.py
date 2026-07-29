@@ -1,4 +1,5 @@
 from pathlib import Path
+import sqlite3
 
 import pytest
 
@@ -15,6 +16,7 @@ def test_position_lifecycle_and_partial_exit():
     assert p.state == TradeState.PARTIAL
     assert p.remaining_quantity == 5
     assert p.realised_quantity == 5
+    assert p.realised_pnl == 50
     assert p.stop == 100
     p = transition(p, "TRAIL", "2026-01-15", trailing_stop=106)
     assert p.state == TradeState.TRAILING
@@ -22,6 +24,7 @@ def test_position_lifecycle_and_partial_exit():
     p = transition(p, "STOP_HIT", "2026-01-20", price=106)
     assert p.state == TradeState.CLOSED
     assert p.remaining_quantity == 0
+    assert p.realised_pnl == 80
 
 
 def test_invalid_transition_rejected():
@@ -50,6 +53,25 @@ def test_portfolio_store_persists_events_and_watchlist(tmp_path: Path):
     loaded = store.get_position(p.trade_id)
     assert loaded is not None
     assert loaded.state == TradeState.READY
+    assert loaded.initial_stop == 185
     assert len(store.open_positions()) == 1
     store.remember_candidate("XYZ", "POSITIONAL_6_12M", "2026-02-02", 82.5)
     store.remember_candidate("XYZ", "POSITIONAL_6_12M", "2026-02-03", 79.0)
+
+
+def test_portfolio_store_migrates_existing_position_table(tmp_path: Path):
+    db = tmp_path / "legacy_portfolio.db"
+    with sqlite3.connect(db) as conn:
+        conn.execute("""CREATE TABLE v2_positions (
+            trade_id TEXT PRIMARY KEY, symbol TEXT, horizon TEXT, state TEXT,
+            created_date TEXT, updated_date TEXT, entry REAL, stop REAL,
+            target1 REAL, target2 REAL, quantity REAL, remaining_quantity REAL,
+            realised_quantity REAL, last_price REAL, exit_price REAL, reason TEXT
+        )""")
+    store = PortfolioStore(db)
+    store.initialize()
+    position = new_position("ABC", "SWING_1_3M", "2026-01-01", 100, 95, 110, 120)
+    store.save_position(position, "CREATE")
+    loaded = store.get_position(position.trade_id)
+    assert loaded is not None
+    assert loaded.initial_stop == 95
