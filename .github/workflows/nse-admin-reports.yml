@@ -15,8 +15,6 @@ on:
   schedule:
     # 06:45 AM IST weekdays
     - cron: "15 1 * * 1-5"
-    # 06:45 AM IST weekdays
-    - cron: "15 1 * * 1-5"
 
 permissions:
   contents: read
@@ -36,10 +34,10 @@ jobs:
       DB_PATH: nse_scanner.db
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
 
       - name: Setup Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v6
         with:
           python-version: "3.11"
 
@@ -54,10 +52,6 @@ jobs:
         run: |
           if [[ "${{ github.event_name }}" == "workflow_dispatch" ]]; then
             MODE="${{ inputs.report }}"
-          elif [[ "${{ github.event.schedule }}" == "0 18 * * 1-5" ]]; then
-            MODE="health"
-          elif [[ "${{ github.event.schedule }}" == "5 18 * * 1-5" ]]; then
-            MODE="users"
           else
             MODE="both"
           fi
