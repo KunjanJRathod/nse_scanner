@@ -1,9 +1,9 @@
 {
-  "run_time": "2026-07-29 17:37:11 IST",
+  "run_time": "2026-07-30 09:51:13 IST",
   "status": "SUCCESS",
-  "scan_date": "2026-07-28",
+  "scan_date": "2026-07-29",
   "stocks_scanned": 25,
-  "high_conviction": 10,
-  "watchlist": 15,
+  "high_conviction": 19,
+  "watchlist": 6,
   "json_fresh": true
 }
