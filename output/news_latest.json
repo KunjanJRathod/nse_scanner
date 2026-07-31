@@ -1,7 +1,113 @@
 {
+  "NESTLEIND": {
+    "symbol": "NESTLEIND",
+    "collected_at": "2026-07-31T10:20:37.523325",
+    "days_back": 30,
+    "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "30-Jul-2026 18:01:53",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_30072026180107_67thAGMminutessigned.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "24-Jul-2026 18:00:54",
+        "subject": "Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_24072026180000_NewspaperAdvt24072026signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "23-Jul-2026 18:26:02",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_23072026182359_AnalystsMeet4Aug2026signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "22-Jul-2026 11:18:41",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_22072026111812_BSENSEUFRs30062026signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "22-Jul-2026 11:11:18",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_22072026111047_BSENSEUFRs30062026signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "15-Jul-2026 17:09:23",
+        "subject": "Action(s) taken or orders passed",
+        "type": "ORDER_WIN",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_15072026170846_STXIntimationVATOrder15072026signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "06-Jul-2026 17:59:27",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_06072026175841_StxIntimation745FYQ12627signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "03-Jul-2026 18:36:55",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026183521_EVotingResultsScrutinizerReport66thAGMNestleIndiasigned.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "03-Jul-2026 16:09:16",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026160831_67thAGMOutcomesigned.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "03-Jul-2026 09:57:25",
+        "subject": "Record Date",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026095524_BSENSEOutcomeSD03072026signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "NESTLEIND",
+        "date": "03-Jul-2026 09:53:48",
+        "subject": "Dividend",
+        "type": "CORPORATE_ACTION",
+        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026095130_BSENSEOutcomeSD03072026signed.pdf"
+      }
+    ],
+    "deals": [],
+    "headlines": [],
+    "flags": [
+      "ANN:ORDER_WIN — Action(s) taken or orders passed",
+      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
+    ],
+    "news_tone": "NEUTRAL",
+    "has_news": true,
+    "ann_count": 11,
+    "deal_count": 0,
+    "headline_count": 0
+  },
   "GPTHEALTH": {
     "symbol": "GPTHEALTH",
-    "collected_at": "2026-07-30T09:50:02.203799",
+    "collected_at": "2026-07-31T10:20:42.090162",
     "days_back": 30,
     "announcements": [
       {
@@ -66,7 +172,7 @@
   },
   "PEL": {
     "symbol": "PEL",
-    "collected_at": "2026-07-30T09:50:06.590753",
+    "collected_at": "2026-07-31T10:20:46.570154",
     "days_back": 30,
     "announcements": [],
     "deals": [],
@@ -78,151 +184,19 @@
     "deal_count": 0,
     "headline_count": 0
   },
-  "360ONE": {
-    "symbol": "360ONE",
-    "collected_at": "2026-07-30T09:50:10.883797",
-    "days_back": 30,
-    "announcements": [
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "28-Jul-2026 17:17:28",
-        "subject": "Amendment(s)",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_28072026171546_SEIntimation_Amendment_to_SPSSA_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "28-Jul-2026 12:36:08",
-        "subject": "Disclosure under SEBI Takeover Regulations",
-        "type": "DEAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/team_sandeshc_30062026112241_360_ONE.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "21-Jul-2026 17:53:50",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_21072026174535_20260721_TranscriptofEarningsCall-signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "21-Jul-2026 17:28:16",
-        "subject": "ESOP/ESOS/ESPS",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_21072026172715_2026721_AllotmentofESOPs_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "16-Jul-2026 19:12:37",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_16072026191214_20260716_Audiorecording_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "16-Jul-2026 17:06:22",
-        "subject": "Monitoring Agency Report",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_16072026170355_20260716MonitoringAgencyreport_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "16-Jul-2026 15:56:40",
-        "subject": "Investor Presentation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_16072026155427_Investor_Presentation_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "16-Jul-2026 15:33:41",
-        "subject": "Options to purchase securities",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_16072026153018_Outcomewithresultupdate.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "16-Jul-2026 15:21:43",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_16072026152123_Outcomewithresultupdate.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "10-Jul-2026 21:36:13",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_10072026213537_20260710NoticeofEarningsCall.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "360ONE",
-        "date": "08-Jul-2026 12:25:01",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/IIFLWAM_08072026122432_Intimation.pdf"
-      }
-    ],
-    "deals": [],
-    "headlines": [],
-    "flags": [
-      "ANN:DEAL — Disclosure under SEBI Takeover Regulations",
-      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
-    ],
-    "news_tone": "NEUTRAL",
-    "has_news": true,
-    "ann_count": 11,
-    "deal_count": 0,
-    "headline_count": 0
-  },
-  "ASHAPURMIN": {
-    "symbol": "ASHAPURMIN",
-    "collected_at": "2026-07-30T09:50:15.740621",
-    "days_back": 30,
-    "announcements": [
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "ASHAPURMIN",
-        "date": "13-Jul-2026 11:23:09",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/ASHAPURMIN_13072026112200_Cert_Reg_74_5_30_06_2026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "ASHAPURMIN",
-        "date": "06-Jul-2026 11:11:48",
-        "subject": "Disclosure under SEBI Takeover Regulations",
-        "type": "DEAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/team_bbodade_28042026163809_ASHAPURMIN.pdf"
-      }
-    ],
-    "deals": [],
-    "headlines": [],
-    "flags": [
-      "ANN:DEAL — Disclosure under SEBI Takeover Regulations",
-      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
-    ],
-    "news_tone": "NEUTRAL",
-    "has_news": true,
-    "ann_count": 2,
-    "deal_count": 0,
-    "headline_count": 0
-  },
   "ACE": {
     "symbol": "ACE",
-    "collected_at": "2026-07-30T09:50:19.950604",
+    "collected_at": "2026-07-31T10:20:51.139957",
     "days_back": 30,
     "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "ACE",
+        "date": "31-Jul-2026 14:25:58",
+        "subject": "Copy of Newspaper Publication",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/ACE_31072026142548_Newspaper-publication_Reminder_iepf.pdf"
+      },
       {
         "source": "NSE_ANNOUNCEMENT",
         "symbol": "ACE",
@@ -373,15 +347,470 @@
     "flags": [],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 18,
+    "ann_count": 19,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "BAJAJHLDNG": {
+    "symbol": "BAJAJHLDNG",
+    "collected_at": "2026-07-31T10:20:55.427454",
+    "days_back": 30,
+    "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "BAJAJHLDNG",
+        "date": "31-Jul-2026 15:43:44",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_31072026154326_BHILOUTCOMEBSENSE.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "BAJAJHLDNG",
+        "date": "13-Jul-2026 17:38:02",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_13072026173740_BHIL_74_5__June_2026_signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "BAJAJHLDNG",
+        "date": "08-Jul-2026 16:54:47",
+        "subject": "Copy of Newspaper Publication",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_08072026165431_BHIL_-_Post_Dispatch_SE_Intimation_signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "BAJAJHLDNG",
+        "date": "07-Jul-2026 17:24:43",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_07072026172316_BHIL_Intimation_-AGM_Notice_AR-Y2026-Signed.pdf"
+      }
+    ],
+    "deals": [],
+    "headlines": [],
+    "flags": [
+      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
+    ],
+    "news_tone": "NEUTRAL",
+    "has_news": true,
+    "ann_count": 4,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "CAMS": {
+    "symbol": "CAMS",
+    "collected_at": "2026-07-31T10:21:00.156382",
+    "days_back": 30,
+    "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "29-Jul-2026 18:11:33",
+        "subject": "Allotment of Securities",
+        "type": "FUNDRAISING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_29072026181122_ESOP.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "23-Jul-2026 18:45:31",
+        "subject": "Cessation",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CAMS_23072026184519_Fintuple_Resignation_of_KMP_Signed.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "20-Jul-2026 18:01:03",
+        "subject": "Acquisition",
+        "type": "DEAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/CAMS_20072026180050_Fintuple_acquistion.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "09-Jul-2026 16:51:02",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_09072026165053_Earnings_Call_Intimation.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "08-Jul-2026 17:21:50",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_08072026172140_Reg_74_5__08072026_final.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "08-Jul-2026 17:05:59",
+        "subject": "Amendment to AOA/MOA",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_08072026170546_Intimation_to_SE_MOA_Amendment.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "08-Jul-2026 16:49:18",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_08072026164908_Voting_Results_and_Scrutiniser_Report.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "07-Jul-2026 19:52:15",
+        "subject": "Shareholders meeting",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_07072026195122_CAMS_Proceedings_of_AGM_with_presentation.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "03-Jul-2026 14:57:50",
+        "subject": "Granting/withdrawal/surrender/cancellation/suspension of key licenses/ regulatory approvals",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_03072026145740_CAMS_Gift_City_SE_Announcement_03072026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CAMS",
+        "date": "01-Jul-2026 11:43:55",
+        "subject": "Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Jaiganesh_01072026114333_AGM_Covering_letter_Addendum_to_Annual_Report.pdf"
+      }
+    ],
+    "deals": [],
+    "headlines": [],
+    "flags": [
+      "ANN:FUNDRAISING — Allotment of Securities",
+      "ANN:DEAL — Acquisition",
+      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul",
+      "RISK:REGULATORY — Granting/withdrawal/surrender/cancellation/suspension of key"
+    ],
+    "news_tone": "NEUTRAL",
+    "has_news": true,
+    "ann_count": 10,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "IDFCFIRSTB": {
+    "symbol": "IDFCFIRSTB",
+    "collected_at": "2026-07-31T10:21:04.825587",
+    "days_back": 30,
+    "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "31-Jul-2026 13:43:45",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_31072026134257_IDFCFIRSTB_Earnings_Call_Transcript__Q1FY27.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "31-Jul-2026 13:07:08",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_31072026130622_IDFCFIRSTB_Earnings_Call_Transcript__Q1FY27.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "26-Jul-2026 12:45:32",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_26072026124314_IDFCFIRSTB_Earnings_Call_Audio_Replay_Q1FY27.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "25-Jul-2026 17:36:39",
+        "subject": "Record Date",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_25072026173619_BM_Outcome_Consol.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "25-Jul-2026 17:29:16",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_25072026172900_BM_Outcome_Consol.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "25-Jul-2026 17:01:17",
+        "subject": "Investor Presentation",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_25072026170055_Investor_Presentation_Q1FY27_SE.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "25-Jul-2026 16:06:05",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_25072026160509_BM_Press_Release_Q1FY27.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "25-Jul-2026 15:57:36",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_25072026155609_BM_Outcome_Financial_Q1FY27.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "25-Jul-2026 13:58:17",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_25072026135741_IDFCFIRSTB_Earnings_Call_Intimation_June_2026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "22-Jul-2026 20:06:10",
+        "subject": "ESOP/ESOS/ESPS",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_22072026200110_NRC_Outcome_Grant_of_ESOP_22072026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "20-Jul-2026 16:49:51",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_20072026164833_IDFCFIRSTB_Earnings_Call_Intimation_June_2026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "14-Jul-2026 19:16:33",
+        "subject": "ESOP/ESOS/ESPS",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_14072026191541_ESOP_Allotment_June_14_2026.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "07-Jul-2026 17:35:42",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_07072026173523_Letter_Reg_74_5_SEBI_DP_Q1FY27.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "IDFCFIRSTB",
+        "date": "03-Jul-2026 14:38:19",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/IDFCFIRSTB_03072026143710_IDFCFB_Provisional_Release_Jun-26.pdf"
+      }
+    ],
+    "deals": [],
+    "headlines": [],
+    "flags": [
+      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
+    ],
+    "news_tone": "NEUTRAL",
+    "has_news": true,
+    "ann_count": 14,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "KTKBANK": {
+    "symbol": "KTKBANK",
+    "collected_at": "2026-07-31T10:21:09.599223",
+    "days_back": 30,
+    "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "31-Jul-2026 11:40:19",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_31072026113817_PPIDsd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "30-Jul-2026 18:35:38",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_30072026183455_concalloutcomejune2026.zip"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "30-Jul-2026 18:24:17",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_30072026182202_PPRCSVETTED.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "29-Jul-2026 19:28:54",
+        "subject": "Investor Presentation",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_29072026192650_investorspptfinalsd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "29-Jul-2026 18:03:44",
+        "subject": "Appointment",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_29072026180255_IDFSE.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "29-Jul-2026 17:20:19",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_29072026172008_PRjune26.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "29-Jul-2026 17:06:55",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_29072026170528_ResultsfinalSDjune26.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "27-Jul-2026 18:44:33",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_27072026184338_SE_IntimationSD.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "22-Jul-2026 19:17:25",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_22072026191644_ConcallIntimationsd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "20-Jul-2026 18:06:21",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_20072026180604_ASPR.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "18-Jul-2026 20:11:27",
+        "subject": "Appointment",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_18072026200935_IDNEWAS.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "16-Jul-2026 18:41:23",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_16072026183716_SE_Intimation_SD.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "15-Jul-2026 16:23:39",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_15072026162249_EDPRF.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "15-Jul-2026 16:17:32",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_15072026161547_EDAssumingcharge.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "15-Jul-2026 16:14:19",
+        "subject": "Appointment",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_15072026161318_EDAssumingcharge.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "07-Jul-2026 18:11:29",
+        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
+        "type": "REGULATORY",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_07072026180811_Seven45.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "01-Jul-2026 17:07:58",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_01072026170736_SE_Intimationsd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "01-Jul-2026 15:22:17",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_01072026152055_Regulationsd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "KTKBANK",
+        "date": "01-Jul-2026 15:17:42",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/KTKBANK_01072026151543_PKBPJ.pdf"
+      }
+    ],
+    "deals": [],
+    "headlines": [],
+    "flags": [
+      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
+    ],
+    "news_tone": "NEUTRAL",
+    "has_news": true,
+    "ann_count": 19,
     "deal_count": 0,
     "headline_count": 0
   },
   "CREDITACC": {
     "symbol": "CREDITACC",
-    "collected_at": "2026-07-30T09:50:24.194925",
+    "collected_at": "2026-07-31T10:21:13.935690",
     "days_back": 30,
     "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "CREDITACC",
+        "date": "31-Jul-2026 11:55:03",
+        "subject": "Clarification - Financial Results",
+        "type": "RESULTS",
+        "attachment": "-"
+      },
       {
         "source": "NSE_ANNOUNCEMENT",
         "symbol": "CREDITACC",
@@ -498,232 +927,19 @@
     "deals": [],
     "headlines": [],
     "flags": [
+      "ANN:RESULTS — Clarification - Financial Results",
       "ANN:FUNDRAISING — Allotment of Securities",
       "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 14,
-    "deal_count": 0,
-    "headline_count": 0
-  },
-  "BAJAJHLDNG": {
-    "symbol": "BAJAJHLDNG",
-    "collected_at": "2026-07-30T09:50:28.973746",
-    "days_back": 30,
-    "announcements": [
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "BAJAJHLDNG",
-        "date": "13-Jul-2026 17:38:02",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_13072026173740_BHIL_74_5__June_2026_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "BAJAJHLDNG",
-        "date": "08-Jul-2026 16:54:47",
-        "subject": "Copy of Newspaper Publication",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_08072026165431_BHIL_-_Post_Dispatch_SE_Intimation_signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "BAJAJHLDNG",
-        "date": "07-Jul-2026 17:24:43",
-        "subject": "Shareholders meeting",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/BAJAJHLDNG_07072026172316_BHIL_Intimation_-AGM_Notice_AR-Y2026-Signed.pdf"
-      }
-    ],
-    "deals": [],
-    "headlines": [],
-    "flags": [
-      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
-    ],
-    "news_tone": "NEUTRAL",
-    "has_news": true,
-    "ann_count": 3,
-    "deal_count": 0,
-    "headline_count": 0
-  },
-  "GROWWLIQID": {
-    "symbol": "GROWWLIQID",
-    "collected_at": "2026-07-30T09:50:33.227944",
-    "days_back": 30,
-    "announcements": [],
-    "deals": [],
-    "headlines": [],
-    "flags": [],
-    "news_tone": "NEUTRAL",
-    "has_news": false,
-    "ann_count": 0,
-    "deal_count": 0,
-    "headline_count": 0
-  },
-  "KIRLFER": {
-    "symbol": "KIRLFER",
-    "collected_at": "2026-07-30T09:50:37.531599",
-    "days_back": 30,
-    "announcements": [],
-    "deals": [],
-    "headlines": [],
-    "flags": [],
-    "news_tone": "NEUTRAL",
-    "has_news": false,
-    "ann_count": 0,
-    "deal_count": 0,
-    "headline_count": 0
-  },
-  "KROSS": {
-    "symbol": "KROSS",
-    "collected_at": "2026-07-30T09:50:42.374447",
-    "days_back": 30,
-    "announcements": [
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "29-Jul-2026 16:58:06",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_29072026165638_Reg_30_27072026_Outcome_writtentranscript__.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "28-Jul-2026 19:08:15",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_28072026190720_Reg_30_28072026_Intimation.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "27-Jul-2026 13:03:41",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_27072026130118_Reg_30_27072026_Outcome_Audio.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "25-Jul-2026 19:01:58",
-        "subject": "Investor Presentation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_25072026190056_Investor_Presentation_30062026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "25-Jul-2026 14:08:14",
-        "subject": "Copy of Newspaper Publication",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_25072026140625_Reg47_Newspaper_Publication_30062026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 20:28:48",
-        "subject": "Resignation of Director/KMP/SMP",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/KROSS_ROID_92942_KMP_Doc.zip"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 20:13:45",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026201316_Press_Release_Q1_FY27.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 20:09:34",
-        "subject": "Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026200906_Reg_30_Intimation_of_AGM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 20:05:16",
-        "subject": "Resignation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026200438_Reg_30_Resignation_SMP.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 20:01:53",
-        "subject": "Resignation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026200032_Reg_30_Resignation_ID.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 19:58:08",
-        "subject": "Change in Director(s)",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026195639_Reg_30_Appointment_Re-appointment_Directors.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 19:54:13",
-        "subject": "Appointment",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026195338_Reg_30_Appointment_Re-appointment_Directors.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 18:39:28",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026183831_Outcome_BM_24072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "24-Jul-2026 18:32:35",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_24072026183158_Outcome_BM_24072026.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "20-Jul-2026 16:18:15",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_20072026161711_Reg_30_27072026_Intimation_.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "KROSS",
-        "date": "06-Jul-2026 17:50:28",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/8910457293_06072026174953_Reg74_5__SEBI_D_and_P_Regulation_.pdf"
-      }
-    ],
-    "deals": [],
-    "headlines": [],
-    "flags": [
-      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
-    ],
-    "news_tone": "NEUTRAL",
-    "has_news": true,
-    "ann_count": 16,
+    "ann_count": 15,
     "deal_count": 0,
     "headline_count": 0
   },
   "EMCURE": {
     "symbol": "EMCURE",
-    "collected_at": "2026-07-30T09:50:46.736957",
+    "collected_at": "2026-07-31T10:21:18.357857",
     "days_back": 30,
     "announcements": [
       {
@@ -805,14 +1021,6 @@
         "subject": "Acquisition",
         "type": "DEAL",
         "attachment": "https://nsearchives.nseindia.com/corporate/EMCURE_03072026101035_EPLIntimationRegulation30AcquisitionMantraPRefFinal.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "EMCURE",
-        "date": "30-Jun-2026 17:57:43",
-        "subject": "Change in Management",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/EMCURE_30062026175646_IntimationChangeSMPMrKuberJagdaleF.pdf"
       }
     ],
     "deals": [],
@@ -825,15 +1033,71 @@
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 11,
+    "ann_count": 10,
     "deal_count": 0,
     "headline_count": 0
   },
   "MANKIND": {
     "symbol": "MANKIND",
-    "collected_at": "2026-07-30T09:50:50.979906",
+    "collected_at": "2026-07-31T10:21:22.857580",
     "days_back": 30,
     "announcements": [
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "31-Jul-2026 15:01:30",
+        "subject": "Copy of Newspaper Publication",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_31072026150107_CoveringNP_SD.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "30-Jul-2026 20:28:18",
+        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30072026202807_Audiorecording.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "30-Jul-2026 16:01:22",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30072026160053_Outcome_Sd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "30-Jul-2026 15:53:27",
+        "subject": "Press Release",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30072026155320_CoveringPR.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "30-Jul-2026 15:46:20",
+        "subject": "Investor Presentation",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30072026154612_CoveringIP.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "30-Jul-2026 15:31:08",
+        "subject": "Giving guarantees/indemnity/ becoming a surety for third party",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30072026153055_Outcome_Sd.pdf"
+      },
+      {
+        "source": "NSE_ANNOUNCEMENT",
+        "symbol": "MANKIND",
+        "date": "30-Jul-2026 15:21:51",
+        "subject": "Outcome of Board Meeting",
+        "type": "MEETING",
+        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30072026152122_Outcome_Sd.pdf"
+      },
       {
         "source": "NSE_ANNOUNCEMENT",
         "symbol": "MANKIND",
@@ -905,14 +1169,6 @@
         "subject": "Copy of Newspaper Publication",
         "type": "GENERAL",
         "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_01072026111946_Covering.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "MANKIND",
-        "date": "30-Jun-2026 11:54:56",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/MANKIND1_30062026115440_Intimation_of_AGM_sd.pdf"
       }
     ],
     "deals": [],
@@ -923,13 +1179,27 @@
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 10,
+    "ann_count": 16,
+    "deal_count": 0,
+    "headline_count": 0
+  },
+  "LIQUIDETF": {
+    "symbol": "LIQUIDETF",
+    "collected_at": "2026-07-31T10:21:27.128963",
+    "days_back": 30,
+    "announcements": [],
+    "deals": [],
+    "headlines": [],
+    "flags": [],
+    "news_tone": "NEUTRAL",
+    "has_news": false,
+    "ann_count": 0,
     "deal_count": 0,
     "headline_count": 0
   },
   "MANORAMA": {
     "symbol": "MANORAMA",
-    "collected_at": "2026-07-30T09:50:55.805059",
+    "collected_at": "2026-07-31T10:21:31.551323",
     "days_back": 30,
     "announcements": [
       {
@@ -1001,268 +1271,139 @@
     "deal_count": 0,
     "headline_count": 0
   },
-  "NESTLEIND": {
-    "symbol": "NESTLEIND",
-    "collected_at": "2026-07-30T09:51:00.173747",
+  "NH": {
+    "symbol": "NH",
+    "collected_at": "2026-07-31T10:21:36.075798",
     "days_back": 30,
     "announcements": [
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "24-Jul-2026 18:00:54",
+        "symbol": "NH",
+        "date": "30-Jul-2026 16:51:44",
         "subject": "Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_24072026180000_NewspaperAdvt24072026signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_30072026164703_SE_letter_weblink_letter_July_30_2026.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "23-Jul-2026 18:26:02",
+        "symbol": "NH",
+        "date": "28-Jul-2026 16:20:13",
         "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_23072026182359_AnalystsMeet4Aug2026signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_28072026161916_SE_Investors_Call-_Q1_2026-27.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "22-Jul-2026 11:18:41",
-        "subject": "Press Release",
+        "symbol": "NH",
+        "date": "24-Jul-2026 14:21:27",
+        "subject": "Copy of Newspaper Publication",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_22072026111812_BSENSEUFRs30062026signed.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_24072026142113_SENewspaperPublicationAGM.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "22-Jul-2026 11:11:18",
-        "subject": "Outcome of Board Meeting",
-        "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_22072026111047_BSENSEUFRs30062026signed.pdf"
+        "symbol": "NH",
+        "date": "24-Jul-2026 00:00:07",
+        "subject": "General Updates",
+        "type": "GENERAL",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_23072026235957_SEBRSR2026.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "15-Jul-2026 17:09:23",
-        "subject": "Action(s) taken or orders passed",
-        "type": "ORDER_WIN",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_15072026170846_STXIntimationVATOrder15072026signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "06-Jul-2026 17:59:27",
-        "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
-        "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_06072026175841_StxIntimation745FYQ12627signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "03-Jul-2026 18:36:55",
+        "symbol": "NH",
+        "date": "23-Jul-2026 23:57:48",
         "subject": "Shareholders meeting",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026183521_EVotingResultsScrutinizerReport66thAGMNestleIndiasigned.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_23072026235736_SEAGMNotice2026.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "03-Jul-2026 16:09:16",
-        "subject": "Shareholders meeting",
+        "symbol": "NH",
+        "date": "20-Jul-2026 14:17:43",
+        "subject": "Copy of Newspaper Publication",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026160831_67thAGMOutcomesigned.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_20072026141720_SE-_Newspaper_publication-_Pre_Dispatch.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "03-Jul-2026 09:57:25",
-        "subject": "Record Date",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026095524_BSENSEOutcomeSD03072026signed.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "NESTLEIND",
-        "date": "03-Jul-2026 09:53:48",
-        "subject": "Dividend",
-        "type": "CORPORATE_ACTION",
-        "attachment": "https://nsearchives.nseindia.com/corporate/NESTLEIND1_03072026095130_BSENSEOutcomeSD03072026signed.pdf"
+        "symbol": "NH",
+        "date": "02-Jul-2026 17:51:31",
+        "subject": "Reply to Clarification- Financial results",
+        "type": "RESULTS",
+        "attachment": "https://nsearchives.nseindia.com/corporate/Narayana_01072026193706_Clarification_letter_NSE.pdf"
       }
     ],
     "deals": [],
     "headlines": [],
     "flags": [
-      "ANN:ORDER_WIN — Action(s) taken or orders passed",
-      "RISK:REGULATORY — Certificate under SEBI (Depositories and Participants) Regul"
+      "ANN:RESULTS — Reply to Clarification- Financial results"
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 10,
+    "ann_count": 7,
     "deal_count": 0,
     "headline_count": 0
   },
-  "SGFIN": {
-    "symbol": "SGFIN",
-    "collected_at": "2026-07-30T09:51:04.415606",
+  "PROTEAN": {
+    "symbol": "PROTEAN",
+    "collected_at": "2026-07-31T10:21:40.235946",
     "days_back": 30,
     "announcements": [
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "20-Jul-2026 08:46:39",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_20072026084618_Pressreleasetopload.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "18-Jul-2026 11:59:41",
+        "symbol": "PROTEAN",
+        "date": "28-Jul-2026 18:05:47",
         "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_18072026115854_transcriptiontoupload.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_28072026180537_Earnings_Call_Intimation_-_Aug_2026.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "17-Jul-2026 11:45:43",
-        "subject": "General Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_17072026114355_AIFINTIMATION.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "15-Jul-2026 12:41:28",
+        "symbol": "PROTEAN",
+        "date": "17-Jul-2026 14:37:59",
         "subject": "Copy of Newspaper Publication",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_15072026124022_newspaper_advertisment.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_17072026143745_Intimation_-_Newspaper_clipping_PB_notice.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 21:23:01",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
+        "symbol": "PROTEAN",
+        "date": "16-Jul-2026 17:53:54",
+        "subject": "Shareholders meeting",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026212231_Audio_recording.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_16072026175346_Intimation_-_Postal_Ballot_Notice_July_2026.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 17:53:17",
-        "subject": "Monitoring Agency Report",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026175245_Monitoring_Agency_Covering_Letter.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:58:21",
-        "subject": "ESOP/ESOS/ESPS",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026145808_NRC_Outcome.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:44:42",
-        "subject": "Resignation of Director/KMP/SMP",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFIN_ROID_91735_KMP_Doc.zip"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:28:59",
-        "subject": "Press Release",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026142844_investorpresentation.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:26:33",
-        "subject": "Investor Presentation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026142610_investorpresentation.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:11:18",
-        "subject": "Appointment",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026141106_OUTCOMEOFBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:08:26",
-        "subject": "Resignation",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026140815_OUTCOMEOFBM.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "14-Jul-2026 14:05:43",
+        "symbol": "PROTEAN",
+        "date": "15-Jul-2026 16:06:27",
         "subject": "Outcome of Board Meeting",
         "type": "MEETING",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_14072026135718_OUTCOMEOFBM.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_15072026160507_BM_Outcome_Circular_Resolution_for_Postal_Ballot_Activity.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "09-Jul-2026 16:59:15",
+        "symbol": "PROTEAN",
+        "date": "09-Jul-2026 16:08:31",
         "subject": "General Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_09072026165549_SE_Intimation.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_09072026160814_doc.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "07-Jul-2026 18:21:39",
-        "subject": "Analysts/Institutional Investor Meet/Con. Call Updates",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_07072026181517_Intimation_Concall.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "06-Jul-2026 18:24:03",
+        "symbol": "PROTEAN",
+        "date": "07-Jul-2026 11:45:37",
         "subject": "Certificate under SEBI (Depositories and Participants) Regulations, 2018",
         "type": "REGULATORY",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_06072026182352_74_5__DP_toupload.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_07072026114521_doc.pdf"
       },
       {
         "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "01-Jul-2026 11:31:59",
-        "subject": "Press Release",
+        "symbol": "PROTEAN",
+        "date": "03-Jul-2026 18:13:48",
+        "subject": "General Updates",
         "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_01072026112700_Announcement_Loan_Book.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "30-Jun-2026 18:55:25",
-        "subject": "Change in Director(s)",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_30062026185502_Changeinmgt.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "30-Jun-2026 18:44:30",
-        "subject": "Shareholders meeting",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_30062026183928_scrutinizerreport.pdf"
-      },
-      {
-        "source": "NSE_ANNOUNCEMENT",
-        "symbol": "SGFIN",
-        "date": "30-Jun-2026 13:31:47",
-        "subject": "Shareholders meeting",
-        "type": "GENERAL",
-        "attachment": "https://nsearchives.nseindia.com/corporate/SGFINSERVE_30062026132156_Proceedings_of_AGM.pdf"
+        "attachment": "https://nsearchives.nseindia.com/corporate/PROTEANCS_03072026181338_Intimation_-_MOU_with_NECTAR.pdf"
       }
     ],
     "deals": [],
@@ -1272,7 +1413,7 @@
     ],
     "news_tone": "NEUTRAL",
     "has_news": true,
-    "ann_count": 20,
+    "ann_count": 7,
     "deal_count": 0,
     "headline_count": 0
   }
